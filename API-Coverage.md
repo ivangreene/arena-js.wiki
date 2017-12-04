@@ -9,7 +9,7 @@
 - [X] PUT /v2/channels/:slug
 - [ ] PUT /v2/channels/:slug/sort
 - [X] DELETE /v2/channels/:slug
-- [ ] POST /v2/channels/:slug/blocks
+- [X] POST /v2/channels/:slug/blocks
 - [ ] PUT /v2/channels/:channel_id/blocks/:id/selection
 - [X] GET /v2/channels/:id/collaborators
 - [X] POST /v2/channels/:id/collaborators
@@ -21,7 +21,7 @@
 - [ ] POST /v2/channels/:slug/blocks
 - [ ] PUT /v2/blocks/:id
 - [ ] PUT /v2/channels/:channel_id/blocks/:id/selection
-- [ ] DELETE /v2/channel/:channel_id/blocks/:id
+- [X] DELETE /v2/channel/:channel_id/blocks/:id
 
 #### Users
 - [ ] GET /v2/users/:id
