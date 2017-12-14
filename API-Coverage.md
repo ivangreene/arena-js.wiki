@@ -24,11 +24,11 @@
 - [X] DELETE /v2/channel/:channel_id/blocks/:id
 
 #### Users
-- [ ] GET /v2/users/:id
-- [ ] GET /v2/users/:id/channel
-- [ ] GET /v2/users/:id/channels
-- [ ] GET /v2/users/:id/following
-- [ ] GET /v2/users/:id/followers
+- [X] GET /v2/users/:id
+- [ ] GET /v2/users/:id/channel - seems broken
+- [X] GET /v2/users/:id/channels
+- [X] GET /v2/users/:id/following
+- [X] GET /v2/users/:id/followers
 
 #### Search
 - [ ] GET /v2/search?q=:q
