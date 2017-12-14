@@ -31,7 +31,7 @@
 - [X] GET /v2/users/:id/followers
 
 #### Search
-- [ ] GET /v2/search?q=:q
-- [ ] GET /v2/search/users?q=:q
-- [ ] GET /v2/search/channels?q=:q
-- [ ] GET /v2/search/blocks?q=:q
+- [X] GET /v2/search?q=:q
+- [X] GET /v2/search/users?q=:q
+- [X] GET /v2/search/channels?q=:q
+- [X] GET /v2/search/blocks?q=:q
